@@ -64,6 +64,8 @@ jobs:
               "cloudAutoSyncSchedule",
               "cloudAutoSyncRun",
               "framelog_save_archive_if_unchanged",
+              "save(candidate,{autoSync:true})",
+              "save(defaultDB(),{autoSync:true})",
           ]
           missing = [marker for marker in required if marker not in js]
           if missing:
