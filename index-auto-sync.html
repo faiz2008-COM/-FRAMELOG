@@ -652,6 +652,7 @@ async function persistSnapshot(source){
 }
 // Replaces the complete archive only after a durable write succeeds. Used by
 // restore/reset flows; the live in-memory archive is not changed beforehand.
+// Auto Sync is opt-in here so restoring Cloud data does not immediately re-upload it.
 function save(candidate=db,options={}){
   if(writeBusy){toast('Penyimpanan lain sedang berlangsung. Tunggu hingga selesai lalu coba kembali.','error');return Promise.resolve(false)}
   const intended=cloneState(candidate);
