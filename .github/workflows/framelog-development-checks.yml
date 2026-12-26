@@ -66,6 +66,9 @@ jobs:
               "framelog_save_archive_if_unchanged",
               "save(candidate,{autoSync:true})",
               "save(defaultDB(),{autoSync:true})",
+              "cloudAutoSyncQueueRetry",
+              "cloudAutoSyncBindNetworkEvents",
+              "addEventListener(\u0027online\u0027,cloudAutoSyncOnReconnect)",
           ]
           missing = [marker for marker in required if marker not in js]
           if missing:
